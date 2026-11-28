@@ -1,3 +1,9 @@
+phi-adapter-webos (0.2.5-2) trixie; urgency=medium
+
+  * Rebuilt against phi-adapter-sdk 0.42.0
+
+ -- Marius Schumacher <marius.schumacher@phisys.com>  Sat, 28 Nov 2026 20:01:42 +0100
+
 phi-adapter-webos (0.2.5-1) trixie; urgency=medium
 
   * Rebuilt against phi-adapter-sdk 0.29.0 (network clients).
